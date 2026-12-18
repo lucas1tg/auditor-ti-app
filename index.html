@@ -30,11 +30,28 @@ main{padding:16px 14px 40px}.summary{background:var(--panel);border:1px solid va
 .actions{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}button{background:var(--panel2);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:10px 12px;font-weight:600}
 .note{margin-top:20px;color:var(--muted);font-size:12px}
 @media(min-width:600px){main{padding:22px 20px 50px}header{padding:30px 22px}}
- .topnav{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:14px}.topnav label{font-size:12px;color:var(--muted)}.topnav select{background:#1a2940;color:#edf3fb;border:1px solid #2b3b52;border-radius:9px;padding:9px;max-width:100%}.topnav a{color:#78a9ff;font-size:13px;font-weight:650}</style>
+ .topnav{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:14px}.topnav label{font-size:12px;color:var(--muted)}.topnav select{background:#1a2940;color:#edf3fb;border:1px solid #2b3b52;border-radius:9px;padding:9px;max-width:100%}.topnav a{color:#78a9ff;font-size:13px;font-weight:650}
+.exam-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.exam-metric{background:#1a2940;border-radius:10px;padding:11px}.exam-metric b{display:block;font-size:21px;color:var(--accent)}.exam-metric span{font-size:12px;color:var(--muted)}.exam-detail{font-size:13px;padding:8px 0;border-top:1px solid var(--line);line-height:1.5}</style>
 </head>
 <body>
 <header><div class="wrap"><h1>Conteúdos Programáticos</h1><p>Organize seus estudos por concurso</p><nav class="topnav"><label for="contestMenu">Escolher concurso</label> <select id="contestMenu" onchange="if(this.value)location.href=this.value"><option value="./">Auditor de TI — STC/MA</option><option value="./agente-tecnologia.html">Agente de Tecnologia — Banco do Brasil</option><option value="./upload-edital.html">＋ Adicionar edital</option></select></nav></div></header>
 <main class="wrap">
+<section class="summary exam-info">
+ <h2 style="font-size:17px;margin:0 0 12px">Informações da prova — Edital nº 01/2026 · STC/MA</h2>
+ <div class="exam-grid">
+  <div class="exam-metric"><b>80</b><span>questões objetivas</span></div>
+  <div class="exam-metric"><b>4 horas</b><span>duração da objetiva</span></div>
+  <div class="exam-metric"><b>30</b><span>Conhecimentos Gerais · peso 1</span></div>
+  <div class="exam-metric"><b>50</b><span>Conhecimentos Específicos · peso 2</span></div>
+ </div>
+ <p class="small" style="margin-top:12px">Questões de múltipla escolha, com cinco alternativas. Para Auditor de TI (código 32), Noções de Informática não integra os Conhecimentos Gerais.</p>
+ <h3 style="font-size:14px;margin:16px 0 8px">Etapas e critérios</h3>
+ <div class="exam-detail"><strong>Prova objetiva:</strong> média ponderada mínima de 6,00 (escala de 0 a 10), sem zerar nenhuma disciplina de Conhecimentos Gerais ou Específicos.</div>
+ <div class="exam-detail"><strong>Estudo de caso:</strong> duas questões práticas sobre Conhecimentos Específicos, até 30 linhas cada; duração de 3 horas; média mínima de 6,00.</div>
+ <div class="exam-detail"><strong>Correção do estudo de caso:</strong> para Auditor de TI, limite de 24 candidatos da ampla concorrência, além dos candidatos negros e PcD habilitados, conforme regras do edital.</div>
+ <div class="exam-detail"><strong>Avaliação de títulos:</strong> classificatória, até 2,30 pontos.</div>
+ <p class="small" style="margin-top:10px">Distribuição de questões informada por bloco; o edital não fixa quantidade de questões por disciplina individual.</p>
+</section>
 <section class="summary">
  <div class="sumrow"><strong>Progresso geral</strong><div class="pct" id="percent">0%</div></div>
  <div class="track"><div class="fill" id="bar"></div></div>
